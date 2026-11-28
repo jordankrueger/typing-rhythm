@@ -65,3 +65,7 @@ take it to a doctor, who can use real tests.
 
 Remove the Typing Rhythm lines from `~/.hammerspoon/init.lua`, reload Hammerspoon, and
 delete `~/TypingRhythm`.
+
+## Support
+
+If this logger is useful to you, you can leave me a tip on [Ko-fi](https://ko-fi.com/jordankrueger).
